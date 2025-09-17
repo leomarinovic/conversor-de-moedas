@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <!-- Transferir para script.js -->
+    <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js" type="module"></script>]
+    <title>Conversor de Moedas</title>
+</head>
+
+<body>
+    <dotlottie-wc src="https://lottie.host/26b77941-120a-4f0a-9eb1-f94ca70ec765/CV5m1nip8A.lottie"
+        style="width: 300px;height: 300px" speed="1" autoplay loop></dotlottie-wc>
+
+    <main>
+
+        <label>
+            Converter <b>de</b>
+            <select>
+                <option>R$ Real Brasileiro</option>
+            </select>
+        </label>
+
+        <label>
+            Converter <b>para</b>
+            <select class="currency-select">
+                <option value="dolar">US$ Dólar Americano</option>
+                <option value="euro">€ Euro</option>
+            </select>
+        </label>
+
+        <label>
+            Valor
+            <input class="input-inicial" placeholder="R$ 10.000">
+        </label>
+
+        <button class="convertButton">Converter</button>
+
+        <section>
+
+            <div class="currency-box">
+                <img src="./assets/real.png" alt="logo-moeda-a-converter">
+                <p class="currency">Real</p>
+                <p class="currency-value-to-convert">R$ 0,00</p>
+            </div>
+
+            <img class="arrow-img" src="./assets/arrow.png" alt="seta">
+
+            <div class="currency-box">
+                <img class="currency-img" src="./assets/dollar.png" alt="logo-moeda-convertida">
+                <p class="currency" id="currency-name">Dólar Americano</p>
+                <p class="currency-value">US$ 0.00</p>
+            </div>
+
+        </section>
+
+    </main>
+</body>
+<script src="script.js"></script>
+
+</html>
