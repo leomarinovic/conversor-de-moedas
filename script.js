@@ -31,8 +31,8 @@ function convertValues() {
     currencyValueToConvert.innerHTML = new Intl.NumberFormat('pt-BR', {
         style: 'currency',
         currency: 'BRL'
-    }).format(inputInicialValue);
-}
+    }).format(inputInicialValue)
+};
 
 
 function changeCurrency() {
