@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./styles.css">
     <!-- Transferir o script para script.js -->
-    <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js" type="module"></script>]
+    <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js" type="module"></script>
     <title>Conversor de Moedas</title>
 </head>
 
@@ -18,8 +18,12 @@
 
         <label>
             Converter <b>de</b>
-            <select>
-                <option>R$ Real Brasileiro</option>
+            <select class="first-currency-select">
+                <option value="real">R$ Real Brasileiro</option>
+                <option value="dolar">US$ Dólar Americano</option>
+                <option value="euro">€ Euro</option>
+                <option value="libra">£ Libra</option>
+                <option value="bitcoin">₿ Bitcoin</option>
             </select>
         </label>
 
@@ -28,12 +32,15 @@
             <select class="currency-select">
                 <option value="dolar">US$ Dólar Americano</option>
                 <option value="euro">€ Euro</option>
+                <option value="libra">£ Libra</option>
+                <option value="euro">₿ Bitcoin</option>
+                <option value="real">R$ Real Brasileiro</option>
             </select>
         </label>
 
         <label>
             Valor
-            <input class="input-inicial" placeholder="R$ 10.000">
+            <input class="input-inicial" placeholder="R$ 1">
         </label>
 
         <button class="convertButton">Converter</button>
@@ -49,7 +56,7 @@
             <img class="arrow-img" src="./assets/arrow.png" alt="seta">
 
             <div class="currency-box">
-                <img class="currency-img" src="./assets/dollar.png" alt="logo-moeda-convertida">
+                <img class="currency-img" src="./assets/dolar.png" alt="logo-moeda-convertida">
                 <p class="currency" id="currency-name">Dólar Americano</p>
                 <p class="currency-value">US$ 0.00</p>
             </div>
